@@ -1,0 +1,92 @@
+[
+  {
+    "purchase_id": "t01",
+    "platform": "J-TaxRefund",
+    "original_tax_jpy": 904,
+    "estimated_refund_jpy": 904,
+    "actual_refund_jpy": null,
+    "customs_status": "completed",
+    "method_set": true,
+    "notes": "before possible fees"
+  },
+  {
+    "purchase_id": "t03",
+    "platform": "J-TaxRefund",
+    "original_tax_jpy": 741,
+    "estimated_refund_jpy": 741,
+    "actual_refund_jpy": null,
+    "customs_status": "completed",
+    "method_set": true,
+    "notes": "before possible fees"
+  },
+  {
+    "purchase_id": "t05",
+    "platform": "PIE VAT",
+    "original_tax_jpy": 2100,
+    "estimated_refund_jpy": 1470,
+    "actual_refund_jpy": null,
+    "customs_status": "completed",
+    "method_set": true,
+    "notes": ""
+  },
+  {
+    "purchase_id": "t06",
+    "platform": "J-TaxRefund",
+    "original_tax_jpy": 1090,
+    "estimated_refund_jpy": 1090,
+    "actual_refund_jpy": null,
+    "customs_status": "completed",
+    "method_set": true,
+    "notes": "before possible fees"
+  },
+  {
+    "purchase_id": "t08",
+    "platform": "J-TaxRefund",
+    "original_tax_jpy": 553,
+    "estimated_refund_jpy": 553,
+    "actual_refund_jpy": null,
+    "customs_status": "completed",
+    "method_set": true,
+    "notes": "before possible fees"
+  },
+  {
+    "purchase_id": "t09",
+    "platform": "JP Refund",
+    "original_tax_jpy": 1228,
+    "estimated_refund_jpy": 1039,
+    "actual_refund_jpy": null,
+    "customs_status": "completed",
+    "method_set": true,
+    "notes": ""
+  },
+  {
+    "purchase_id": "t10",
+    "platform": "Global Blue",
+    "original_tax_jpy": 1080,
+    "estimated_refund_jpy": 832,
+    "actual_refund_jpy": null,
+    "customs_status": "completed",
+    "method_set": true,
+    "notes": "original tax inferred"
+  },
+  {
+    "purchase_id": "t11",
+    "platform": "J-TaxRefund",
+    "original_tax_jpy": 1530,
+    "estimated_refund_jpy": 1530,
+    "actual_refund_jpy": null,
+    "customs_status": "completed",
+    "method_set": true,
+    "notes": "before possible fees"
+  },
+  {
+    "purchase_id": "t14",
+    "platform": null,
+    "original_tax_jpy": 1800,
+    "estimated_refund_jpy": null,
+    "actual_refund_jpy": null,
+    "customs_status": null,
+    "method_set": null,
+    "notes": "tax free confirmed; net price 18000; method unknown"
+  }
+]

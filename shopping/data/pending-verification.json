@@ -1,0 +1,183 @@
+[
+  {
+    "issue": "missing receipt details",
+    "purchase_id": "t01"
+  },
+  {
+    "issue": "missing receipt details",
+    "purchase_id": "t08"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p02-01"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p02-02"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p02-03"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p02-04"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p03-01"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p03-02"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p03-03"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p03-04"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p03-05"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p03-06"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p03-07"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p03-08"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p03-09"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p03-10"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p03-11"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p05-01"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p06-01"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p06-02"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p06-03"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p06-04"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p06-05"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p07-01"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p09-01"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p09-02"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p09-03"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p09-04"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p09-05"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p09-06"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p09-07"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p09-08"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p09-09"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p10-01"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p11-01"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p11-02"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p11-03"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p11-04"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p11-05"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p11-06"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p11-07"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p12-01"
+  },
+  {
+    "issue": "image not acquired",
+    "product_id": "p12-02"
+  },
+  {
+    "issue": "UMBRO date, actual payment, tax method and customs status unknown"
+  },
+  {
+    "issue": "cashmere brown similar image allowed but not acquired"
+  },
+  {
+    "issue": "historical comparison prices incomplete"
+  }
+]

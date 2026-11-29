@@ -1,0 +1,10 @@
+{
+  "start": "2026-11-21",
+  "end": "2026-11-28",
+  "rate": 0.208,
+  "gross_jpy": 132660,
+  "prior_estimated_refund_jpy": 8159,
+  "new_tax_potential_jpy": 1800,
+  "conditional_net_jpy": 122701,
+  "actual_refunds_confirmed": false
+}

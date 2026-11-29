@@ -1,0 +1,80 @@
+{
+  "_note": "站內分類與標註（非收據資料）：品牌取自各筆交易店名；products 可針對單一商品覆寫品牌／類別；similar_image_allowed 為允許標示相近款圖的商品；extra_images 為額外照片。",
+  "categories": [
+    "服飾",
+    "鞋款",
+    "藥妝美妝",
+    "食品伴手禮",
+    "生活雜貨"
+  ],
+  "purchases": {
+    "t01": {
+      "brand": "UNIQLO",
+      "category": "服飾"
+    },
+    "t02": {
+      "brand": "名古屋伴手禮",
+      "category": "食品伴手禮"
+    },
+    "t03": {
+      "brand": "松本清",
+      "category": "藥妝美妝"
+    },
+    "t04": {
+      "brand": "UNIQLO",
+      "category": "服飾"
+    },
+    "t05": {
+      "brand": "mont-bell",
+      "category": "服飾"
+    },
+    "t06": {
+      "brand": "UNIQLO",
+      "category": "服飾"
+    },
+    "t07": {
+      "brand": "COMME CA",
+      "category": "服飾"
+    },
+    "t08": {
+      "brand": "大國藥妝",
+      "category": "藥妝美妝"
+    },
+    "t09": {
+      "brand": "@cosme",
+      "category": "藥妝美妝"
+    },
+    "t10": {
+      "brand": "atmos",
+      "category": "鞋款"
+    },
+    "t11": {
+      "brand": "UNIQLO",
+      "category": "服飾"
+    },
+    "t12": {
+      "brand": "MUJI",
+      "category": "生活雜貨"
+    },
+    "t13": {
+      "brand": "金澤甘蝦仙貝",
+      "category": "食品伴手禮"
+    },
+    "t14": {
+      "brand": "FREAK'S STORE × UMBRO",
+      "category": "服飾"
+    }
+  },
+  "products": {},
+  "similar_image_allowed": [
+    "p11-02"
+  ],
+  "extra_images": {
+    "p14-01": [
+      {
+        "label": "原始吊牌照",
+        "path": "images/products/umbro-original-tag.jpeg"
+      }
+    ]
+  }
+}

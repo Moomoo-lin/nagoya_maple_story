@@ -1,0 +1,20 @@
+[
+  {
+    "product_id": "p04-01",
+    "path": "images/products/uniqlo-hooded-brown.jpg",
+    "source": "IMG_1101.jpeg",
+    "status": "user_reference"
+  },
+  {
+    "product_id": "p14-01",
+    "path": "images/products/umbro-brown-check.jpg",
+    "source": "IMG_0982(1).jpeg",
+    "status": "user_photo_crop"
+  },
+  {
+    "product_id": "p13-01",
+    "path": "images/products/shrimp-gold.jpg",
+    "source": "IMG_1061(1).jpeg",
+    "status": "user_reference"
+  }
+]

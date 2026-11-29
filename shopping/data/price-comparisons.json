@@ -1,0 +1,75 @@
+[
+  {
+    "name": "白蝦仙貝粉色",
+    "status": "comparison_only",
+    "jpy": 648,
+    "quantity": 22
+  },
+  {
+    "name": "甘蝦仙貝金盒",
+    "status": "comparison_only",
+    "jpy": 1620,
+    "quantity": 28
+  },
+  {
+    "name": "御菓蔵白蝦米果",
+    "status": "comparison_only",
+    "jpy": 702,
+    "quantity": 14
+  },
+  {
+    "name": "黑粉蝦餅",
+    "status": "comparison_only",
+    "jpy": 864,
+    "quantity": null
+  },
+  {
+    "name": "HOKA Bondi 9",
+    "status": "comparison_only",
+    "jpy": null,
+    "quantity": null
+  },
+  {
+    "name": "Salomon 黑鞋 25cm",
+    "status": "comparison_only",
+    "jpy": null,
+    "quantity": null
+  },
+  {
+    "name": "TNF 紫標 N25FU080",
+    "status": "comparison_only",
+    "jpy": null,
+    "quantity": null
+  },
+  {
+    "name": "TNF Alpen 女裝套頭外套",
+    "status": "comparison_only",
+    "jpy": null,
+    "quantity": null
+  },
+  {
+    "name": "FREAK’S STORE 其他服飾",
+    "status": "comparison_only",
+    "jpy": null,
+    "quantity": null
+  },
+  {
+    "name": "呆呆獸周邊",
+    "status": "comparison_only",
+    "jpy": null,
+    "quantity": null
+  },
+  {
+    "name": "昆布糖",
+    "status": "comparison_only",
+    "jpy": null,
+    "quantity": null
+  },
+  {
+    "name": "New Balance U2002RM",
+    "status": "purchased_comparison",
+    "taiwan_quote_twd": 5400,
+    "japan_net_jpy": 11048,
+    "image": "images/price-comparisons/new-balance-quote.jpeg"
+  }
+]

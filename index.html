@@ -227,6 +227,59 @@ footer{margin-top:30px;text-align:center;font-size:.8rem;color:var(--muted)}
 html.rm .sway,html.rm .bob,html.rm .drift,html.rm .spin-slow,html.rm .bounce{animation:none!important}
 html.rm .leaf-float{display:none}
 .motion-toggle{position:fixed;right:12px;bottom:calc(12px + var(--safe-b));z-index:40;width:44px;height:44px;border-radius:50%;border:var(--line);background:var(--yamabuki);box-shadow:3px 3px 0 var(--ink);cursor:pointer;font-size:1.1rem;display:grid;place-items:center}
+/* ===== LEDGER ===== */
+/* ledger */
+.ld-hero{background:var(--coral-soft)}
+.ld-big{font-size:2rem;font-weight:900;line-height:1.1}
+.ld-sub{font-size:.85rem;color:#5c5755}
+.ld-grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.ld-stat{border:var(--line);border-radius:var(--r-lg);padding:8px 10px;background:#fff}
+.ld-stat small{display:block;color:var(--muted);font-size:.74rem;line-height:1.3}
+.ld-stat b{font-size:1.15rem}
+.ld-stat.warnbg{background:var(--yamabuki-soft)} .ld-stat.okbg{background:var(--wakatake-soft)}
+.ld-bar{margin:6px 0}
+.ld-bar .row{display:flex;justify-content:space-between;font-size:.85rem;gap:8px}
+.ld-bar .track{height:12px;border:2px solid var(--ink);border-radius:99px;background:#fff;overflow:hidden;margin-top:2px}
+.ld-bar .fill{height:100%;background:var(--mizu)}
+.ld-chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.ld-chip{padding:3px 11px;border:2px solid var(--ink);border-radius:99px;background:#fff;font-size:.82rem;font-weight:700;cursor:pointer}
+.ld-chip.on{background:var(--yamabuki)}
+.badge.ok{background:var(--wakatake)} .badge.todo{background:var(--yamabuki)} .badge.alert{background:var(--coral)} .badge.na{background:#fff;border-style:dashed;color:#6b6460}
+.ld-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:360px){.ld-grid{grid-template-columns:1fr}}
+.ld-card{border:var(--line);border-radius:var(--r-lg);background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.ld-img{aspect-ratio:3/4;background:#fff;position:relative;border-bottom:var(--line)}
+.ld-img img{width:100%;height:100%;object-fit:cover;display:block}
+.ld-ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:8px;font-size:.82rem;font-weight:700;color:#8b8480;background:repeating-linear-gradient(45deg,#fff,#fff 8px,#f4f1ea 8px,#f4f1ea 16px)}
+.ld-ph small{display:block;font-weight:500;font-size:.72rem;margin-top:2px}
+.ld-body{padding:8px 10px 10px;font-size:.84rem;line-height:1.45}
+.ld-body h4{font-size:.92rem;line-height:1.35;margin-bottom:2px}
+.ld-body .tiny{margin-top:2px}
+.ld-thumbs{display:flex;gap:6px;margin:8px 0}
+.ld-thumbs .t{width:44px;height:58px;border:2px solid var(--ink);border-radius:8px;overflow:hidden;position:relative;background:#fff;flex:0 0 auto}
+.ld-thumbs .t img{width:100%;height:100%;object-fit:cover}
+.ld-thumbs .t .ld-ph{font-size:.6rem;padding:2px}
+.ld-line{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:2px dashed #E7E1D8;font-size:.86rem}
+.ld-line:last-child{border-bottom:0}
+.ld-line .r{text-align:right;white-space:nowrap}
+.ld-line .ops{display:flex;gap:4px;margin-top:2px;justify-content:flex-end}
+.ld-mini{padding:0 8px;border:2px solid var(--ink);border-radius:99px;background:#fff;font-size:.74rem;cursor:pointer;line-height:1.6}
+.ld-miss{border:2px dashed var(--ink);border-radius:var(--r-md);padding:8px 10px;background:var(--yamabuki-soft);font-size:.85rem;margin:6px 0}
+.ld-steps{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.ld-steps span{font-size:.74rem;border:2px solid var(--ink);border-radius:99px;padding:0 8px;background:#fff}
+.ld-steps span.d{background:var(--wakatake)} .ld-steps span.n{border-style:dashed;color:#6b6460}
+.ld-ctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px;font-size:.85rem}
+.ld-ctl input[type=number]{width:110px;padding:5px 8px;border:2px solid var(--ink);border-radius:10px;background:#fff;font-size:.9rem}
+.ld-tools{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+.ld-dlg{border:var(--line);border-radius:var(--r-xl);padding:16px;background:var(--paper);max-width:min(92vw,380px);width:100%}
+.ld-dlg::backdrop{background:rgba(62,58,57,.45)}
+.ld-dlg h3{margin-bottom:8px}
+.ld-acts{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+.ld-cmp{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+.ld-cmp>div{border:var(--line);border-radius:var(--r-lg);padding:8px 10px;background:#fff}
+.ld-cmp small{display:block;color:var(--muted);font-size:.74rem}
+.ld-cmp b{font-size:1.1rem}
+
 </style>
 </head>
 <body>
@@ -284,6 +337,8 @@ html.rm .leaf-float{display:none}
     <a href="#flights">航班</a>
     <a href="#days">每日行程</a>
     <a href="#shopping">購物</a>
+    <a href="#ledger">購物帳本</a>
+    <a href="#compare">比價</a>
     <a href="#budget">記帳</a>
     <a href="#guides">攻略</a>
     <a href="#jp">日文小記</a>
@@ -409,6 +464,21 @@ html.rm .leaf-float{display:none}
   <div class="tabs" id="shoptabs" role="tablist"></div>
   <div id="shoppanels"></div>
 </section>
+
+<!-- LEDGER -->
+<section id="ledger" class="section">
+  <div class="section-head"><div><div class="kicker">SHOPPING LEDGER</div><h2 class="c-coral">購物帳本</h2></div></div>
+  <div class="tabs" id="ledgertabs" role="tablist"></div>
+  <div id="ledgerbox"></div>
+</section>
+
+<!-- COMPARE -->
+<section id="compare" class="section">
+  <div class="section-head"><div><div class="kicker">PRICE COMPARE</div><h2 class="c-blue">比價專區</h2></div></div>
+  <div id="comparebox"></div>
+</section>
+<dialog id="ldlg" class="ld-dlg"><form method="dialog" id="ldform"></form></dialog>
+<script type="application/json" id="ledger-embed">{"trip":{"start":"2026-11-21","end":"2026-11-28","rate":0.208,"gross_jpy":132660,"prior_estimated_refund_jpy":8159,"new_tax_potential_jpy":1800,"conditional_net_jpy":122701,"actual_refunds_confirmed":false},"purchases":[{"id":"t01","date":"2026-11-21","store":"UNIQLO 名古屋","gross_jpy":9950,"estimated_twd":2069.6,"actual_paid_jpy":null,"actual_paid_twd":null,"items":[],"detail_status":"missing","tax_status":"refund_pending"},{"id":"t02","date":"2026-11-22","store":"名古屋伴手禮","gross_jpy":2415,"estimated_twd":502.32,"actual_paid_jpy":null,"actual_paid_twd":null,"items":["p02-01","p02-02","p02-03","p02-04"],"detail_status":"recorded","tax_status":"no_refund"},{"id":"t03","date":"2026-11-22","store":"松本清 ESCA","gross_jpy":8298,"estimated_twd":1725.98,"actual_paid_jpy":null,"actual_paid_twd":null,"items":["p03-01","p03-02","p03-03","p03-04","p03-05","p03-06","p03-07","p03-08","p03-09","p03-10","p03-11"],"detail_status":"recorded","tax_status":"refund_pending"},{"id":"t04","date":"2026-11-22","store":"UNIQLO ESCA","gross_jpy":1990,"estimated_twd":413.92,"actual_paid_jpy":null,"actual_paid_twd":null,"items":["p04-01"],"detail_status":"recorded","tax_status":"no_refund"},{"id":"t05","date":"2026-11-25","store":"mont-bell","gross_jpy":23100,"estimated_twd":4804.8,"actual_paid_jpy":null,"actual_paid_twd":null,"items":["p05-01"],"detail_status":"recorded","tax_status":"refund_pending"},{"id":"t06","date":"2026-11-25","store":"UNIQLO 金澤 FORUS","gross_jpy":11990,"estimated_twd":2493.92,"actual_paid_jpy":null,"actual_paid_twd":2493,"items":["p06-01","p06-02","p06-03","p06-04","p06-05"],"detail_status":"recorded","tax_status":"refund_pending"},{"id":"t07","date":"2026-11-26","store":"COMME CA","gross_jpy":3430,"estimated_twd":713.44,"actual_paid_jpy":null,"actual_paid_twd":null,"items":["p07-01"],"detail_status":"recorded","tax_status":"no_refund"},{"id":"t08","date":"2026-11-26","store":"大國藥妝 金澤近江町","gross_jpy":6341,"estimated_twd":1318.93,"actual_paid_jpy":null,"actual_paid_twd":null,"items":[],"detail_status":"missing","tax_status":"refund_pending"},{"id":"t09","date":"2026-11-26","store":"@cosme 金澤 FORUS","gross_jpy":13508,"estimated_twd":2809.66,"actual_paid_jpy":null,"actual_paid_twd":null,"items":["p09-01","p09-02","p09-03","p09-04","p09-05","p09-06","p09-07","p09-08","p09-09"],"detail_status":"recorded","tax_status":"refund_pending"},{"id":"t10","date":"2026-11-27","store":"atmos 金澤","gross_jpy":11880,"estimated_twd":2471.04,"actual_paid_jpy":null,"actual_paid_twd":null,"items":["p10-01"],"detail_status":"recorded","tax_status":"refund_pending"},{"id":"t11","date":"2026-11-27","store":"UNIQLO 金澤 FORUS","gross_jpy":16830,"estimated_twd":3500.64,"actual_paid_jpy":null,"actual_paid_twd":null,"items":["p11-01","p11-02","p11-03","p11-04","p11-05","p11-06","p11-07"],"detail_status":"recorded","tax_status":"refund_pending"},{"id":"t12","date":"2026-11-27","store":"MUJI 金澤 FORUS","gross_jpy":2480,"estimated_twd":515.84,"actual_paid_jpy":null,"actual_paid_twd":null,"items":["p12-01","p12-02"],"detail_status":"recorded","tax_status":"no_refund"},{"id":"t13","date":"2026-11-28","store":"金澤甘蝦仙貝","gross_jpy":648,"estimated_twd":134.78,"actual_paid_jpy":null,"actual_paid_twd":null,"items":["p13-01"],"detail_status":"recorded","tax_status":"no_refund"},{"id":"t14","date":null,"store":"FREAK'S STORE","gross_jpy":19800,"estimated_twd":4118.4,"actual_paid_jpy":null,"actual_paid_twd":null,"items":["p14-01"],"detail_status":"recorded","tax_status":"confirmed_tax_free_method_unknown"}],"products":[{"id":"p02-01","purchase_id":"t02","name":"Jagabee 雞翅味","unit_jpy":600,"quantity":2,"code":null,"total_jpy":1200,"estimated_twd":249.6,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p02-02","purchase_id":"t02","name":"Happy Turn 雞翅味","unit_jpy":220,"quantity":1,"code":null,"total_jpy":220,"estimated_twd":45.76,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p02-03","purchase_id":"t02","name":"吉伊卡哇炸蝦鑰匙圈","unit_jpy":500,"quantity":1,"code":null,"total_jpy":500,"estimated_twd":104.0,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p02-04","purchase_id":"t02","name":"烏薩奇王子鑰匙圈","unit_jpy":495,"quantity":1,"code":null,"total_jpy":495,"estimated_twd":102.96,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p03-01","purchase_id":"t03","name":"Karamucho 辣味薯條","unit_jpy":105,"quantity":1,"code":null,"total_jpy":105,"estimated_twd":21.84,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p03-02","purchase_id":"t03","name":"毛穴撫子小蘇打入浴劑","unit_jpy":220,"quantity":1,"code":null,"total_jpy":220,"estimated_twd":45.76,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p03-03","purchase_id":"t03","name":"迷你手指粉撲（型號待核）","unit_jpy":880,"quantity":1,"code":null,"total_jpy":880,"estimated_twd":183.04,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p03-04","purchase_id":"t03","name":"ROSY ROSA 黑色多功能粉撲 2入","unit_jpy":638,"quantity":1,"code":null,"total_jpy":638,"estimated_twd":132.7,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p03-05","purchase_id":"t03","name":"UHA 鐵葉酸軟糖","unit_jpy":669,"quantity":1,"code":null,"total_jpy":669,"estimated_twd":139.15,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p03-06","purchase_id":"t03","name":"FINO 護髮乳 140ml","unit_jpy":1320,"quantity":1,"code":null,"total_jpy":1320,"estimated_twd":274.56,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p03-07","purchase_id":"t03","name":"薰衣草泡泡入浴劑","unit_jpy":264,"quantity":1,"code":null,"total_jpy":264,"estimated_twd":54.91,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p03-08","purchase_id":"t03","name":"KATE 眼影 OR-1","unit_jpy":1540,"quantity":1,"code":null,"total_jpy":1540,"estimated_twd":320.32,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p03-09","purchase_id":"t03","name":"Laka Mini 120","unit_jpy":990,"quantity":1,"code":null,"total_jpy":990,"estimated_twd":205.92,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p03-10","purchase_id":"t03","name":"CANMAKE 眼線膠筆 04","unit_jpy":792,"quantity":1,"code":null,"total_jpy":792,"estimated_twd":164.74,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p03-11","purchase_id":"t03","name":"CANMAKE 蜜粉 Mini MI","unit_jpy":880,"quantity":1,"code":null,"total_jpy":880,"estimated_twd":183.04,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p04-01","purchase_id":"t04","name":"連帽羅紋上衣｜深咖啡 M","unit_jpy":1990,"quantity":1,"code":"2000223103876","total_jpy":1990,"estimated_twd":413.92,"image":"images/products/uniqlo-hooded-brown.jpg","image_status":"user_reference","purchase_status":"purchased"},{"id":"p05-01","purchase_id":"t05","name":"Neige Down 女裝羽絨外套｜淺灰 S 小立領","unit_jpy":23100,"quantity":1,"code":null,"total_jpy":23100,"estimated_twd":4804.8,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p06-01","purchase_id":"t06","name":"刷毛西裝寬褲｜深咖啡 S","unit_jpy":4990,"quantity":1,"code":"2000222127514","total_jpy":4990,"estimated_twd":1037.92,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p06-02","purchase_id":"t06","name":"棉質寬褲｜淺灰 S","unit_jpy":2990,"quantity":1,"code":"2000228297211","total_jpy":2990,"estimated_twd":621.92,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p06-03","purchase_id":"t06","name":"HEATTECH 圓領｜淺灰 S","unit_jpy":990,"quantity":1,"code":"2000233542528","total_jpy":990,"estimated_twd":205.92,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p06-04","purchase_id":"t06","name":"極暖喀什米爾混紡羅紋高領｜黑 S","unit_jpy":2990,"quantity":1,"code":"2000229039407","total_jpy":2990,"estimated_twd":621.92,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p06-05","purchase_id":"t06","name":"購物袋","unit_jpy":30,"quantity":1,"code":null,"total_jpy":30,"estimated_twd":6.24,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p07-01","purchase_id":"t07","name":"深灰毛絨針織上衣 12-77KM04","unit_jpy":3430,"quantity":1,"code":null,"total_jpy":3430,"estimated_twd":713.44,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p09-01","purchase_id":"t09","name":"GUSUPI 入浴劑（品名待核）","unit_jpy":220,"quantity":1,"code":"4975541095579","total_jpy":220,"estimated_twd":45.76,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p09-02","purchase_id":"t09","name":"美肌時間入浴劑（品名待核）","unit_jpy":220,"quantity":1,"code":"4938165311579","total_jpy":220,"estimated_twd":45.76,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p09-03","purchase_id":"t09","name":"ALLIE 持妝防曬妝前乳","unit_jpy":2167,"quantity":1,"code":"4973167521397","total_jpy":2167,"estimated_twd":450.74,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p09-04","purchase_id":"t09","name":"Heavy Rotation EX03 染眉膏","unit_jpy":924,"quantity":1,"code":"4901433141024","total_jpy":924,"estimated_twd":192.19,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p09-05","purchase_id":"t09","name":"Love Liner R5 奶茶棕","unit_jpy":1760,"quantity":1,"code":"4570159423754","total_jpy":1760,"estimated_twd":366.08,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p09-06","purchase_id":"t09","name":"Laka 103 Humming","unit_jpy":1980,"quantity":1,"code":"8809611861688","total_jpy":1980,"estimated_twd":411.84,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p09-07","purchase_id":"t09","name":"MAPePE 奶茶米折疊梳","unit_jpy":550,"quantity":1,"code":"4901604574408","total_jpy":550,"estimated_twd":114.4,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p09-08","purchase_id":"t09","name":"ALLIE 潤色防曬 01","unit_jpy":2167,"quantity":1,"code":"4973167034088","total_jpy":2167,"estimated_twd":450.74,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p09-09","purchase_id":"t09","name":"&be 持妝氣墊 Light Beige","unit_jpy":3520,"quantity":1,"code":"4589409136139","total_jpy":3520,"estimated_twd":732.16,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p10-01","purchase_id":"t10","name":"New Balance U2002RM Grey/Black 25cm","unit_jpy":11880,"quantity":1,"code":null,"total_jpy":11880,"estimated_twd":2471.04,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p11-01","purchase_id":"t11","name":"AIRism 男士四角內褲 黑 L","unit_jpy":1290,"quantity":1,"code":"2000227586118","total_jpy":1290,"estimated_twd":268.32,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p11-02","purchase_id":"t11","name":"極暖喀什米爾混紡羅紋高領｜深咖啡 S","unit_jpy":2990,"quantity":1,"code":"2000229039629","total_jpy":2990,"estimated_twd":621.92,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p11-03","purchase_id":"t11","name":"美麗諾羅紋高領毛衣｜深咖啡 S","unit_jpy":2990,"quantity":1,"code":"2000226210069","total_jpy":2990,"estimated_twd":621.92,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p11-04","purchase_id":"t11","name":"美麗諾羅紋高領毛衣｜米色 M","unit_jpy":2990,"quantity":1,"code":"2000232387038","total_jpy":2990,"estimated_twd":621.92,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p11-05","purchase_id":"t11","name":"UNIQLO : C 大學T｜深咖啡 M","unit_jpy":3990,"quantity":1,"code":"2000220741187","total_jpy":3990,"estimated_twd":829.92,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p11-06","purchase_id":"t11","name":"AIRism 男士四角內褲 黑 L","unit_jpy":1290,"quantity":1,"code":"2000227586118","total_jpy":1290,"estimated_twd":268.32,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p11-07","purchase_id":"t11","name":"AIRism 男士四角內褲 黑 L","unit_jpy":1290,"quantity":1,"code":"2000227586323","total_jpy":1290,"estimated_twd":268.32,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p12-01","purchase_id":"t12","name":"遮熱折疊陽傘 深灰近黑","unit_jpy":1990,"quantity":1,"code":null,"total_jpy":1990,"estimated_twd":413.92,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p12-02","purchase_id":"t12","name":"磁吸理線器 黑","unit_jpy":490,"quantity":1,"code":null,"total_jpy":490,"estimated_twd":101.92,"image":null,"image_status":"pending","purchase_status":"purchased"},{"id":"p13-01","purchase_id":"t13","name":"えび恋し 金色袋裝 15片","unit_jpy":648,"quantity":1,"code":null,"total_jpy":648,"estimated_twd":134.78,"image":"images/products/shrimp-gold.jpg","image_status":"user_reference","purchase_status":"purchased"},{"id":"p14-01","purchase_id":"t14","name":"UMBRO FSSP Padding Track Jacket 咖啡格紋 F","unit_jpy":19800,"quantity":1,"code":"11-53-3944-00010-2890","total_jpy":19800,"estimated_twd":4118.4,"image":"images/products/umbro-brown-check.jpg","image_status":"user_photo_crop","purchase_status":"purchased"}],"tax":[{"purchase_id":"t01","platform":"J-TaxRefund","original_tax_jpy":904,"estimated_refund_jpy":904,"actual_refund_jpy":null,"customs_status":"completed","method_set":true,"notes":"before possible fees"},{"purchase_id":"t03","platform":"J-TaxRefund","original_tax_jpy":741,"estimated_refund_jpy":741,"actual_refund_jpy":null,"customs_status":"completed","method_set":true,"notes":"before possible fees"},{"purchase_id":"t05","platform":"PIE VAT","original_tax_jpy":2100,"estimated_refund_jpy":1470,"actual_refund_jpy":null,"customs_status":"completed","method_set":true,"notes":""},{"purchase_id":"t06","platform":"J-TaxRefund","original_tax_jpy":1090,"estimated_refund_jpy":1090,"actual_refund_jpy":null,"customs_status":"completed","method_set":true,"notes":"before possible fees"},{"purchase_id":"t08","platform":"J-TaxRefund","original_tax_jpy":553,"estimated_refund_jpy":553,"actual_refund_jpy":null,"customs_status":"completed","method_set":true,"notes":"before possible fees"},{"purchase_id":"t09","platform":"JP Refund","original_tax_jpy":1228,"estimated_refund_jpy":1039,"actual_refund_jpy":null,"customs_status":"completed","method_set":true,"notes":""},{"purchase_id":"t10","platform":"Global Blue","original_tax_jpy":1080,"estimated_refund_jpy":832,"actual_refund_jpy":null,"customs_status":"completed","method_set":true,"notes":"original tax inferred"},{"purchase_id":"t11","platform":"J-TaxRefund","original_tax_jpy":1530,"estimated_refund_jpy":1530,"actual_refund_jpy":null,"customs_status":"completed","method_set":true,"notes":"before possible fees"},{"purchase_id":"t14","platform":null,"original_tax_jpy":1800,"estimated_refund_jpy":null,"actual_refund_jpy":null,"customs_status":null,"method_set":null,"notes":"tax free confirmed; net price 18000; method unknown"}],"cmp":[{"name":"白蝦仙貝粉色","status":"comparison_only","jpy":648,"quantity":22},{"name":"甘蝦仙貝金盒","status":"comparison_only","jpy":1620,"quantity":28},{"name":"御菓蔵白蝦米果","status":"comparison_only","jpy":702,"quantity":14},{"name":"黑粉蝦餅","status":"comparison_only","jpy":864,"quantity":null},{"name":"HOKA Bondi 9","status":"comparison_only","jpy":null,"quantity":null},{"name":"Salomon 黑鞋 25cm","status":"comparison_only","jpy":null,"quantity":null},{"name":"TNF 紫標 N25FU080","status":"comparison_only","jpy":null,"quantity":null},{"name":"TNF Alpen 女裝套頭外套","status":"comparison_only","jpy":null,"quantity":null},{"name":"FREAK’S STORE 其他服飾","status":"comparison_only","jpy":null,"quantity":null},{"name":"呆呆獸周邊","status":"comparison_only","jpy":null,"quantity":null},{"name":"昆布糖","status":"comparison_only","jpy":null,"quantity":null},{"name":"New Balance U2002RM","status":"purchased_comparison","taiwan_quote_twd":5400,"japan_net_jpy":11048,"image":"images/price-comparisons/new-balance-quote.jpeg"}],"pending":[{"issue":"missing receipt details","purchase_id":"t01"},{"issue":"missing receipt details","purchase_id":"t08"},{"issue":"image not acquired","product_id":"p02-01"},{"issue":"image not acquired","product_id":"p02-02"},{"issue":"image not acquired","product_id":"p02-03"},{"issue":"image not acquired","product_id":"p02-04"},{"issue":"image not acquired","product_id":"p03-01"},{"issue":"image not acquired","product_id":"p03-02"},{"issue":"image not acquired","product_id":"p03-03"},{"issue":"image not acquired","product_id":"p03-04"},{"issue":"image not acquired","product_id":"p03-05"},{"issue":"image not acquired","product_id":"p03-06"},{"issue":"image not acquired","product_id":"p03-07"},{"issue":"image not acquired","product_id":"p03-08"},{"issue":"image not acquired","product_id":"p03-09"},{"issue":"image not acquired","product_id":"p03-10"},{"issue":"image not acquired","product_id":"p03-11"},{"issue":"image not acquired","product_id":"p05-01"},{"issue":"image not acquired","product_id":"p06-01"},{"issue":"image not acquired","product_id":"p06-02"},{"issue":"image not acquired","product_id":"p06-03"},{"issue":"image not acquired","product_id":"p06-04"},{"issue":"image not acquired","product_id":"p06-05"},{"issue":"image not acquired","product_id":"p07-01"},{"issue":"image not acquired","product_id":"p09-01"},{"issue":"image not acquired","product_id":"p09-02"},{"issue":"image not acquired","product_id":"p09-03"},{"issue":"image not acquired","product_id":"p09-04"},{"issue":"image not acquired","product_id":"p09-05"},{"issue":"image not acquired","product_id":"p09-06"},{"issue":"image not acquired","product_id":"p09-07"},{"issue":"image not acquired","product_id":"p09-08"},{"issue":"image not acquired","product_id":"p09-09"},{"issue":"image not acquired","product_id":"p10-01"},{"issue":"image not acquired","product_id":"p11-01"},{"issue":"image not acquired","product_id":"p11-02"},{"issue":"image not acquired","product_id":"p11-03"},{"issue":"image not acquired","product_id":"p11-04"},{"issue":"image not acquired","product_id":"p11-05"},{"issue":"image not acquired","product_id":"p11-06"},{"issue":"image not acquired","product_id":"p11-07"},{"issue":"image not acquired","product_id":"p12-01"},{"issue":"image not acquired","product_id":"p12-02"},{"issue":"UMBRO date, actual payment, tax method and customs status unknown"},{"issue":"cashmere brown similar image allowed but not acquired"},{"issue":"historical comparison prices incomplete"}],"brands":{"_note":"站內分類與標註（非收據資料）：品牌取自各筆交易店名；products 可針對單一商品覆寫品牌／類別；similar_image_allowed 為允許標示相近款圖的商品；extra_images 為額外照片。","categories":["服飾","鞋款","藥妝美妝","食品伴手禮","生活雜貨"],"purchases":{"t01":{"brand":"UNIQLO","category":"服飾"},"t02":{"brand":"名古屋伴手禮","category":"食品伴手禮"},"t03":{"brand":"松本清","category":"藥妝美妝"},"t04":{"brand":"UNIQLO","category":"服飾"},"t05":{"brand":"mont-bell","category":"服飾"},"t06":{"brand":"UNIQLO","category":"服飾"},"t07":{"brand":"COMME CA","category":"服飾"},"t08":{"brand":"大國藥妝","category":"藥妝美妝"},"t09":{"brand":"@cosme","category":"藥妝美妝"},"t10":{"brand":"atmos","category":"鞋款"},"t11":{"brand":"UNIQLO","category":"服飾"},"t12":{"brand":"MUJI","category":"生活雜貨"},"t13":{"brand":"金澤甘蝦仙貝","category":"食品伴手禮"},"t14":{"brand":"FREAK'S STORE × UMBRO","category":"服飾"}},"products":{},"similar_image_allowed":["p11-02"],"extra_images":{"p14-01":[{"label":"原始吊牌照","path":"images/products/umbro-original-tag.jpeg"}]}}}</script>
 
 <!-- BUDGET -->
 <section id="budget" class="section">
@@ -1225,6 +1295,243 @@ function bindTodo(root){
 }
 bindTodo(document);
 $('#todo-reset').onclick=()=>{ if(confirm('清除所有打勾狀態？')){ store.set('chk',{}); bindTodo(document); renderDay(false); } };
+
+/* ===================== 購物帳本（LEDGER）===================== */
+/* 資料來源：shopping/data/*.json（優先抓取），抓不到時用 #ledger-embed 內嵌備份。
+   本機修改（價格、退款、新增商品、比價）存在 localStorage，不會改動 JSON；可用「匯出 JSON」帶回 repo。 */
+const LB='shopping/', LOV_KEY='ledgerOv.v1', LTAB_KEY='ledgerTab';
+const LFILES={trip:'trip',purchases:'purchases',products:'products',tax:'tax-refunds',cmp:'price-comparisons',pending:'pending-verification',brands:'brands'};
+const LTABS=[['overview','總覽','coin'],['brands','品牌','bag'],['gallery','圖鑑','star'],['purchases','明細','note'],['tax','退稅','yen'],['pending','待補','warn']];
+let LD=null, LSRC='', lTab=store.get(LTAB_KEY,'overview'), lBrandCat='全部', lGal='全部';
+const lyen=n=>'¥'+Math.round(n).toLocaleString('en-US');
+const ltwd=n=>'NT$'+Math.round(n).toLocaleString('en-US');
+const lnum=v=>(v===''||v==null||isNaN(Number(v)))?null:Number(v);
+const lov=()=>Object.assign({refund:{},price:{},add:[],cmp:{},cmpAdd:[]},store.get(LOV_KEY,{})||{});
+const lsave=o=>store.set(LOV_KEY,o);
+const lHasOv=o=>Object.keys(o.refund).length||Object.keys(o.price).length||o.add.length||Object.keys(o.cmp).length||o.cmpAdd.length;
+const TAXST={refund_pending:['待退款','todo'],no_refund:['不退稅','na'],confirmed_tax_free_method_unknown:['免稅已確認・方式待確認','todo']};
+const IMGST={user_reference:'使用者參考圖',user_photo_crop:'使用者照片裁圖',pending:'圖片待補'};
+const NOTE_ZH={'before possible fees':'未扣可能手續費','original tax inferred':'原稅額為推算','tax free confirmed; net price 18000; method unknown':'已確認免稅；本體價 ¥18,000；退稅方式待確認'};
+const ISSUE_ZH={'UMBRO date, actual payment, tax method and customs status unknown':'FREAK’S STORE × UMBRO：購買日期、實付金額、退稅方式、海關狀態待確認','cashmere brown similar image allowed but not acquired':'深咖啡發熱衣（極暖喀什米爾）：允許用相近款圖，尚未取得','historical comparison prices incomplete':'比價的歷史價格不完整（多項價格待補）'};
+
+async function loadLedgerData(){
+  try{
+    const out={};
+    await Promise.all(Object.entries(LFILES).map(async([k,f])=>{const r=await fetch(LB+'data/'+f+'.json',{cache:'no-cache'}); if(!r.ok) throw new Error(f); out[k]=await r.json();}));
+    LD=out; LSRC='shopping/data/*.json';
+  }catch(e){
+    try{ LD=JSON.parse(document.getElementById('ledger-embed').textContent); LSRC='內嵌備份（可能不是最新）'; }catch(e2){ LD=null; }
+  }
+}
+
+function lmodel(){
+  const ov=lov(), rate=+LD.trip.rate, B=LD.brands||{};
+  const bP=B.purchases||{}, bI=B.products||{};
+  const pur={};
+  LD.purchases.forEach(p=>{const b=bP[p.id]||{brand:p.store,category:'未分類'}; pur[p.id]=Object.assign({},p,{base_gross:p.gross_jpy,items:[],edited:false,brand:b.brand,category:b.category});});
+  const prods=[];
+  LD.products.forEach(p=>{const o=ov.price[p.id]; const unit=o&&o.unit!=null?o.unit:p.unit_jpy, qty=o&&o.qty!=null?o.qty:p.quantity; prods.push(Object.assign({},p,{unit_jpy:unit,quantity:qty,total_jpy:unit*qty,base_total:p.total_jpy,edited:!!o,added:false}));});
+  ov.add.forEach(a=>prods.push({id:a.id,purchase_id:a.purchase_id,name:a.name,unit_jpy:a.unit_jpy,quantity:a.quantity,total_jpy:a.unit_jpy*a.quantity,base_total:0,code:null,image:null,image_status:'pending',purchase_status:'purchased',edited:false,added:true}));
+  const simOK=new Set(B.similar_image_allowed||[]), extra=B.extra_images||{};
+  const keep=[];
+  prods.forEach(p=>{
+    const q=pur[p.purchase_id]; if(!q) return;
+    const b=bI[p.id]||{}; p.brand=b.brand||q.brand; p.category=b.category||q.category;
+    p.date=q.date; p.store=q.store; p.sim=simOK.has(p.id); p.extra=extra[p.id]||[];
+    q.items.push(p); q.gross_jpy+=p.total_jpy-p.base_total; if(p.edited||p.added) q.edited=true; keep.push(p);
+  });
+  const purs=Object.values(pur); purs.forEach(p=>{p.twd=p.gross_jpy*rate;});
+  const tax=LD.tax.map(t=>{const o=ov.refund[t.purchase_id]||{}; const actual=o.actual!=null?o.actual:t.actual_refund_jpy;
+    const received=actual!=null&&(o.received===true||(o.received==null&&LD.trip.actual_refunds_confirmed===true));
+    return Object.assign({},t,{actual,received,p:pur[t.purchase_id]});});
+  const sum=(a,f)=>a.reduce((s,x)=>s+f(x),0);
+  const gross=sum(purs,p=>p.gross_jpy);
+  const est=sum(tax.filter(t=>!t.received&&t.estimated_refund_jpy!=null),t=>t.estimated_refund_jpy);
+  const got=sum(tax.filter(t=>t.received),t=>t.actual);
+  const pot=sum(tax.filter(t=>!t.received&&t.estimated_refund_jpy==null&&t.original_tax_jpy!=null),t=>t.original_tax_jpy);
+  const cmp=LD.cmp.map(c=>{const o=ov.cmp[c.name]; return Object.assign({},c,o?{jpy:o.jpy,quantity:o.qty,edited:true}:{edited:false});});
+  ov.cmpAdd.forEach(c=>cmp.push({id:c.id,name:c.name,status:'comparison_only',jpy:c.jpy,quantity:c.qty,note:c.note,added:true}));
+  return {ov,rate,purs,pur,prods:keep,tax,gross,est,got,pot,net:gross-est-got,netCond:gross-est-got-pot,cmp,
+    dates:purs.filter(p=>p.date).map(p=>p.date).sort()};
+}
+
+const lBadge=(t,c)=>`<span class="badge ${c}">${esc(t)}</span>`;
+const lImg=(p,small)=>{
+  if(p.image) return `<img src="${esc(LB+p.image)}" alt="${esc(p.name)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;ld-ph&quot;>圖片待補</div>'">`;
+  return `<div class="ld-ph">${small?'待補':`圖片待補${p.sim?'<small>可用相近款圖（尚未取得）</small>':''}`}</div>`;
+};
+const lDate=d=>d?d.slice(5).replace('-','/'):'日期待確認';
+
+function lOverview(M){
+  const cats={}; M.purs.forEach(p=>{cats[p.category]=(cats[p.category]||0)+p.gross_jpy;});
+  const order=[...(LD.brands.categories||[]),...Object.keys(cats).filter(c=>!(LD.brands.categories||[]).includes(c))].filter(c=>cats[c]);
+  const max=Math.max(...order.map(c=>cats[c]),1);
+  const miss=M.purs.filter(p=>!p.items.length), missSum=miss.reduce((s,p)=>s+p.gross_jpy,0);
+  const withImg=M.prods.filter(p=>p.image).length;
+  const rcv=M.tax.filter(t=>t.received).length;
+  const t=LD.trip, clean=!lHasOv(M.ov);
+  const chk=clean?(M.gross===t.gross_jpy&&M.est===t.prior_estimated_refund_jpy&&M.netCond===t.conditional_net_jpy?'<span class="badge ok">與 trip.json 總額一致</span>':'<span class="badge alert">與 trip.json 數字不一致，請檢查 JSON</span>'):'<span class="badge todo">含本機修改，與 JSON 不同</span>';
+  return `
+  <div class="card ld-hero"><div class="tiny">${esc(t.start)} → ${esc(t.end)}　已購買商品（不含比價）</div>
+    <div class="ld-big">${lyen(M.gross)}</div><div class="ld-sub">含稅總額　約 ${ltwd(M.gross*M.rate)}（匯率 ${M.rate}）</div>
+    <div class="ld-sub">${M.purs.length} 筆交易・${M.prods.length} 列商品明細・明細已記 ${M.purs.length-miss.length}/${M.purs.length} 筆</div><div style="margin-top:6px">${chk}</div></div>
+  <div class="ld-grid2">
+    <div class="ld-stat warnbg"><small>預估退稅（未入帳）</small><b>${lyen(M.est)}</b><small>${M.tax.filter(t=>t.customs_status==='completed').length} 筆海關已完成；實際金額未確認</small></div>
+    <div class="ld-stat ${M.got?'okbg':''}"><small>已入帳退款</small><b>${lyen(M.got)}</b><small>${rcv}/${M.tax.length} 筆${t.actual_refunds_confirmed?'':'・實際退款未確認'}</small></div>
+    <div class="ld-stat"><small>預估淨支出（總額 − 預估退稅）</small><b>${lyen(M.net)}</b><small>約 ${ltwd(M.net*M.rate)}</small></div>
+    <div class="ld-stat"><small>條件式淨支出</small><b>${lyen(M.netCond)}</b><small>${M.pot?`若外套免稅 ${lyen(M.pot)} 也退到（方式待確認）`:'無待確認的免稅'}</small></div>
+  </div>
+  <div class="card"><h4 style="margin-bottom:6px">${ico('coin')} 類別花費</h4>${order.map(c=>`<div class="ld-bar"><div class="row"><span>${esc(c)}</span><b>${lyen(cats[c])}</b></div><div class="track"><div class="fill" style="width:${Math.round(cats[c]/max*100)}%"></div></div></div>`).join('')}</div>
+  <div class="card soft-yellow"><h4 style="margin-bottom:6px">${ico('warn')} 資料完整度</h4><ul class="tiny" style="font-size:.86rem;color:var(--ink)">
+    <li>收據明細待補：${miss.length} 筆（${lyen(missSum)} 未分項${miss.length?'：'+miss.map(p=>esc(p.store)).join('、'):''}）</li>
+    <li>商品圖片：已有 ${withImg}/${M.prods.length}，其餘標示待補</li>
+    <li>FREAK’S STORE × UMBRO：日期、實付、退稅方式、海關狀態待確認</li>
+    <li>各筆的實付台幣只有 UNIQLO 金澤 FORUS（11/25）有實刷金額，其餘為匯率估算</li></ul></div>
+  <div class="gblock warn"><h4>${ico('warn')} 返台注意</h4><ul><li>食品、動植物產品依台灣海關及防檢規定申報。</li><li>液體及電池依航空規則。</li></ul></div>`;
+}
+
+function lBrands(M){
+  const cats=['全部',...(LD.brands.categories||[])];
+  const map={};
+  M.purs.forEach(p=>{const m=map[p.brand]||(map[p.brand]={brand:p.brand,category:p.category,gross:0,purs:[],items:[]}); m.gross+=p.gross_jpy; m.purs.push(p); m.items.push(...p.items);});
+  let list=Object.values(map).filter(b=>lBrandCat==='全部'||b.category===lBrandCat).sort((a,b)=>b.gross-a.gross);
+  const total=M.gross||1;
+  return `<div class="ld-chips">${cats.map(c=>`<button class="ld-chip ${c===lBrandCat?'on':''}" data-act="bcat" data-v="${esc(c)}" type="button">${esc(c)}</button>`).join('')}</div>`+
+  list.map(b=>{const miss=b.purs.filter(p=>!p.items.length); return `<div class="card"><div class="exp"><div><h4>${esc(b.brand)}</h4><div class="meta tiny">${lBadge(b.category,'shop')} ${b.purs.length} 筆交易・${b.items.length} 列明細</div></div><div class="amt">${lyen(b.gross)}<small>約 ${ltwd(b.gross*M.rate)}・${Math.round(b.gross/total*100)}%</small></div></div>
+    <div class="ld-thumbs">${b.items.slice(0,6).map(i=>`<div class="t" title="${esc(i.name)}">${lImg(i,true)}</div>`).join('')}</div>
+    ${miss.length?`<div class="ld-miss">含 ${miss.length} 筆明細待補（${miss.map(p=>esc(p.store)+' '+lyen(p.gross_jpy)).join('、')}）</div>`:''}
+    <details><summary class="tiny" style="cursor:pointer">展開商品</summary>${b.items.map(i=>`<div class="ld-line"><span>${esc(i.name)}</span><span class="r">${lyen(i.total_jpy)}</span></div>`).join('')||'<div class="tiny">明細待補</div>'}</details></div>`;}).join('')||'<div class="intro">這個類別目前沒有商品。</div>';
+}
+
+function lGallery(M){
+  const cats=['全部','有圖','待補圖',...(LD.brands.categories||[])];
+  let l=M.prods.filter(p=>lGal==='全部'||(lGal==='有圖'&&p.image)||(lGal==='待補圖'&&!p.image)||p.category===lGal);
+  return `<div class="ld-chips">${cats.map(c=>`<button class="ld-chip ${c===lGal?'on':''}" data-act="gcat" data-v="${esc(c)}" type="button">${esc(c)}</button>`).join('')}</div>
+  <div class="tiny" style="margin-bottom:8px">${l.length} 項。沒有照片的商品一律顯示「圖片待補」，不用示意圖代替。</div>
+  <div class="ld-grid">${l.map(p=>`<div class="ld-card"><div class="ld-img">${lImg(p)}</div><div class="ld-body"><div class="tiny">${esc(p.brand)}</div><h4>${esc(p.name)}</h4>
+    <div>${lyen(p.unit_jpy)} × ${p.quantity} = <b>${lyen(p.total_jpy)}</b></div><div class="tiny">${esc(lDate(p.date))}・${esc(p.store)}</div>
+    ${p.code?`<div class="tiny">${esc(p.code)}</div>`:''}
+    <div style="margin-top:4px">${lBadge(IMGST[p.image_status]||p.image_status,p.image?'ok':'na')}${/待核/.test(p.name)?' '+lBadge('品名待核','todo'):''}${p.added?' '+lBadge('本機新增','todo'):''}</div>
+    ${p.extra.map(e=>`<div style="margin-top:4px"><a class="btn sm" href="${esc(LB+e.path)}" target="_blank" rel="noopener">${esc(e.label)}</a></div>`).join('')}</div></div>`).join('')}</div>`;
+}
+
+function lPurchases(M){
+  const ds=[...M.purs].sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));
+  return ds.map(p=>{const ts=TAXST[p.tax_status]||[p.tax_status,'na'];
+    return `<div class="card"><div class="exp"><div><h4>${esc(p.store)}</h4><div class="meta">${esc(lDate(p.date))}</div></div><div class="amt">${lyen(p.gross_jpy)}<small>約 ${ltwd(p.twd)}${p.actual_paid_twd!=null?`・實刷 ${ltwd(p.actual_paid_twd)}`:''}</small></div></div>
+    <div style="margin:6px 0">${lBadge(p.items.length?'明細已記':'明細待補',p.items.length?'ok':'todo')} ${lBadge(ts[0],ts[1])} ${lBadge(p.brand,'shop')}${p.edited?' '+lBadge('含本機修改','todo'):''}</div>
+    ${p.items.length?p.items.map(i=>`<div class="ld-line"><div><div>${esc(i.name)}</div><div class="tiny">${lyen(i.unit_jpy)} × ${i.quantity}${i.code?'・'+esc(i.code):''}${i.edited?'・已改價':''}${i.added?'・本機新增':''}</div></div><div class="r"><b>${lyen(i.total_jpy)}</b><div class="ops"><button class="ld-mini" data-act="editp" data-id="${esc(i.id)}" type="button">改價</button>${i.added?`<button class="ld-mini" data-act="delp" data-id="${esc(i.id)}" type="button">刪</button>`:''}</div></div></div>`).join(''):`<div class="ld-miss">收據明細待補（小計 ${lyen(p.gross_jpy)} 未分項）。</div>`}
+    <div class="ld-tools"><button class="btn sm" data-act="addp" data-id="${esc(p.id)}" type="button">${ico('plus')} 新增商品</button></div></div>`;}).join('')+
+  `<div class="tiny">小計 = 收據小計 + 本機改價／新增的差額。收據上的原始小計請改 shopping/data/purchases.json。</div>`;
+}
+
+function lTax(M){
+  const dn=M.tax.filter(t=>t.customs_status==='completed').length;
+  const none=M.purs.filter(p=>p.tax_status==='no_refund');
+  return `<div class="ld-grid2"><div class="ld-stat warnbg"><small>預估退稅（未入帳）</small><b>${lyen(M.est)}</b></div><div class="ld-stat ${M.got?'okbg':''}"><small>已入帳退款</small><b>${lyen(M.got)}</b></div>
+  <div class="ld-stat"><small>海關已完成</small><b>${dn}/${M.tax.length} 筆</b></div><div class="ld-stat"><small>外套免稅上限（待確認）</small><b>${M.pot?lyen(M.pot):'—'}</b></div></div>
+  <div class="intro">「退款已入帳」只有在填了實際金額並勾選後才會標示；JSON 裡實際退款為空時一律視為未入帳。估計金額多為手續費前。</div>`+
+  M.tax.map(t=>{const p=t.p||{store:t.purchase_id}; const cm=t.customs_status==='completed';
+    return `<div class="card"><div class="exp"><div><h4>${esc(p.store)}</h4><div class="meta">${esc(lDate(p.date))}・${esc(t.platform||'平台待確認')}</div></div><div class="amt">${t.estimated_refund_jpy!=null?lyen(t.estimated_refund_jpy):'待確認'}<small>原稅 ${t.original_tax_jpy!=null?lyen(t.original_tax_jpy):'待補'}</small></div></div>
+    <div class="ld-steps"><span class="${cm?'d':'n'}">海關${cm?'已完成':(t.customs_status?esc(t.customs_status):'待確認')}</span><span class="${t.method_set?'d':'n'}">退款方式${t.method_set?'已設定':'待確認'}</span><span class="${t.received?'d':'n'}">${t.received?'已入帳':'未入帳'}</span></div>
+    ${t.notes?`<div class="tiny">${esc(NOTE_ZH[t.notes]||t.notes)}</div>`:''}
+    <div class="ld-ctl"><label>實際退款 ¥ <input type="number" inputmode="numeric" min="0" step="1" value="${t.actual!=null?t.actual:''}" data-act="rfa" data-tid="${esc(t.purchase_id)}" placeholder="未確認"></label>
+    <label class="chk"><input type="checkbox" data-act="rfr" data-tid="${esc(t.purchase_id)}" ${t.received?'checked':''} ${t.actual==null?'disabled':''}> 已入帳</label></div></div>`;}).join('')+
+  `<div class="card soft-blue"><h4 style="margin-bottom:4px">不退稅</h4><div class="tiny" style="font-size:.86rem;color:var(--ink)">${none.map(p=>esc(p.store)+'（'+lyen(p.gross_jpy)+'）').join('、')||'無'}</div></div>`;
+}
+
+function lPending(M){
+  const items=[];
+  M.purs.filter(p=>!p.items.length).forEach(p=>items.push(['收據明細待補',`${p.store}（${lDate(p.date)}，${lyen(p.gross_jpy)}）`]));
+  const byP={}; M.prods.filter(p=>!p.image).forEach(p=>{(byP[p.purchase_id]=byP[p.purchase_id]||[]).push(p);});
+  Object.keys(byP).forEach(id=>items.push(['商品圖片待補',`${M.pur[id].store}（${lDate(M.pur[id].date)}）：${byP[id].length} 項`]));
+  const rf=M.tax.filter(t=>!t.received).length; if(rf) items.push(['實際退款未入帳',`${rf} 筆尚未確認入帳金額`]);
+  (LD.pending||[]).forEach(x=>{ if(x.issue==='missing receipt details'||x.issue==='image not acquired') return; items.push(['其他待確認',ISSUE_ZH[x.issue]||x.issue]); });
+  return `<div class="intro">缺少的資料一律標待補，不補猜。圖片與收據明細補齊後，更新 shopping/data/*.json 與 shopping/images/ 即可。</div>`+
+  items.map(i=>`<div class="pick"><div class="pick-head"><h4>${esc(i[0])}</h4></div><p class="desc">${esc(i[1])}</p></div>`).join('')+
+  `<details class="card"><summary class="tiny" style="cursor:pointer">缺圖商品清單（${M.prods.filter(p=>!p.image).length}）</summary>${M.prods.filter(p=>!p.image).map(p=>`<div class="ld-line"><span>${esc(p.name)}</span><span class="r tiny">${esc(p.id)}</span></div>`).join('')}</details>`;
+}
+
+function renderLedger(){
+  const box=document.getElementById('ledgerbox'), tabs=document.getElementById('ledgertabs');
+  if(!LD){ box.innerHTML='<div class="intro">購物帳本資料載入失敗（找不到 shopping/data 與內嵌備份）。</div>'; return; }
+  const M=lmodel(); if(!LTABS.some(t=>t[0]===lTab)) lTab='overview';
+  const pend=M.prods.filter(p=>!p.image).length+M.purs.filter(p=>!p.items.length).length;
+  tabs.innerHTML=LTABS.map(t=>`<button class="tab ${t[0]===lTab?'active':''}" role="tab" data-act="ltab" data-id="${t[0]}" type="button">${ico(t[2])} ${t[1]}${t[0]==='pending'?` <span class="cnt">${pend}</span>`:''}</button>`).join('');
+  const body={overview:lOverview,brands:lBrands,gallery:lGallery,purchases:lPurchases,tax:lTax,pending:lPending}[lTab](M);
+  box.innerHTML=body+`<div class="ld-tools"><button class="btn sm" data-act="export" type="button">${ico('down')} 匯出 JSON</button>${lHasOv(M.ov)?`<button class="btn sm" data-act="reset" type="button">${ico('undo')} 清除本機修改</button>`:''}</div><div class="tiny">資料來源：${esc(LSRC)}${lHasOv(M.ov)?'・含本機修改（只存在這個瀏覽器）':''}</div>`;
+  renderCompare(M);
+}
+
+function cmpUnit(c){ return (c.jpy!=null&&c.quantity)?`${lyen(c.jpy/c.quantity)}／單位（${lyen(c.jpy)} ÷ ${c.quantity}，依 quantity 欄位）`:null; }
+function renderCompare(M){
+  const box=document.getElementById('comparebox'); if(!box) return;
+  const nb=M.cmp.filter(c=>c.status==='purchased_comparison'), only=M.cmp.filter(c=>c.status!=='purchased_comparison');
+  const priced=only.filter(c=>c.jpy!=null).length;
+  box.innerHTML=`<div class="card soft-green"><h4 style="margin-bottom:4px">${ico('refresh')} 比價不計入支出</h4><div class="tiny" style="font-size:.86rem;color:var(--ink)">這裡的商品只拿來比較價格，不會加進「購物帳本」的總額、退稅或淨支出。價格缺的標待補。</div></div>`+
+  nb.map(c=>{const pj=(M.prods.find(p=>/U2002RM/.test(p.name))||{}), g=pj.total_jpy, netJ=c.japan_net_jpy, tw=c.taiwan_quote_twd;
+    return `<div class="card"><div class="exp"><div><h4>${esc(c.name)}</h4><div class="meta">${lBadge('已購買・已列入購買明細','ok')} ${lBadge('比價・不重複計入','na')}</div></div></div>
+    ${c.image?`<div style="margin:8px 0"><img src="${esc(LB+c.image)}" alt="台灣報價截圖" loading="lazy" style="width:100%;max-height:360px;object-fit:contain;border:var(--line);border-radius:var(--r-md);background:#fff" onerror="this.outerHTML='<div class=&quot;ld-miss&quot;>報價截圖待補</div>'"></div>`:'<div class="ld-miss">報價截圖待補</div>'}
+    <div class="ld-cmp"><div><small>台灣報價</small><b>${tw!=null?ltwd(tw):'待補'}</b></div><div><small>日本購入（含稅）</small><b>${g!=null?lyen(g):'待補'}</b><small>約 ${g!=null?ltwd(g*M.rate):'待補'}</small></div>
+    <div><small>日本淨價（扣預估退稅）</small><b>${netJ!=null?lyen(netJ):'待補'}</b><small>約 ${netJ!=null?ltwd(netJ*M.rate):'待補'}</small></div>
+    <div><small>預估差額</small><b>${tw!=null&&g!=null?ltwd(tw-g*M.rate):'待補'}</b><small>退稅後約 ${tw!=null&&netJ!=null?ltwd(tw-netJ*M.rate):'待補'}</small></div></div>
+    <div class="tiny">退稅尚未入帳，退稅後的差額為預估。台灣報價截圖是否為同尺寸（25cm）待確認；匯率 ${M.rate}。</div></div>`;}).join('')+
+  `<div class="card"><h4 style="margin-bottom:6px">${ico('cart')} 價格比較清單 <span class="tiny">已填價格 ${priced}/${only.length}</span></h4>`+
+  only.map(c=>{const u=cmpUnit(c); return `<div class="ld-line"><div><div>${esc(c.name)}</div><div class="tiny">${c.jpy!=null?lyen(c.jpy):'價格待補'}${c.quantity?`・數量 ${c.quantity}`:(c.jpy!=null?'・數量待補':'')}${u?`<br>${esc(u)}`:''}${c.note?`<br>${esc(c.note)}`:''}</div></div>
+    <div class="r">${lBadge('比價・未計入','na')}<div class="ops"><button class="ld-mini" data-act="editc" data-k="${esc(c.added?c.id:c.name)}" type="button">改價</button>${c.added?`<button class="ld-mini" data-act="delc" data-k="${esc(c.id)}" type="button">刪</button>`:''}</div></div></div>`;}).join('')+
+  `<div class="ld-tools"><button class="btn sm" data-act="addc" type="button">${ico('plus')} 新增比價</button></div></div>`;
+}
+
+function ldialog(title,fields,ok,hint){
+  const d=document.getElementById('ldlg'), f=document.getElementById('ldform');
+  f.innerHTML=`<h3>${esc(title)}</h3>${hint?`<p class="tiny" style="margin-bottom:8px">${esc(hint)}</p>`:''}`+fields.map(x=>`<label class="f"><span>${esc(x.label)}</span><input name="${x.k}" type="${x.type||'text'}" ${x.type==='number'?'step="1" min="0" inputmode="numeric"':''} value="${esc(x.value??'')}" placeholder="${esc(x.ph||'')}" ${x.req?'required':''}></label>`).join('')+`<div class="ld-acts"><button class="btn sm" value="cancel" formnovalidate>取消</button><button class="btn sm" value="ok" style="background:var(--yamabuki)">儲存</button></div>`;
+  d.returnValue=''; d.onclose=()=>{ if(d.returnValue==='ok') ok(Object.fromEntries(new FormData(f))); };
+  d.showModal();
+}
+
+function lExport(){
+  const M=lmodel();
+  const out={ 'purchases':LD.purchases.map(p=>Object.assign({},p,{gross_jpy:M.pur[p.id].gross_jpy,estimated_twd:Math.round(M.pur[p.id].gross_jpy*M.rate*100)/100,items:M.pur[p.id].items.map(i=>i.id)})),
+    'products':M.prods.map(p=>({id:p.id,purchase_id:p.purchase_id,name:p.name,unit_jpy:p.unit_jpy,quantity:p.quantity,code:p.code,total_jpy:p.total_jpy,estimated_twd:Math.round(p.total_jpy*M.rate*100)/100,image:p.image,image_status:p.image_status,purchase_status:p.purchase_status})),
+    'tax-refunds':M.tax.map(t=>{const o=Object.assign({},t); delete o.p; delete o.received; delete o.actual; o.actual_refund_jpy=t.actual; return o;}),
+    'price-comparisons':M.cmp.map(c=>{const o=Object.assign({},c); delete o.edited; delete o.added; delete o.id; if('quantity' in o&&c.status!=='purchased_comparison') o.quantity=c.quantity; return o;}) };
+  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,2)],{type:'application/json'})); a.download='shopping-ledger-export.json'; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+}
+
+function lClick(e){
+  const b=e.target.closest('[data-act]'); if(!b||b.tagName==='INPUT') return;
+  const act=b.dataset.act, id=b.dataset.id, v=b.dataset.v, ov=lov();
+  if(act==='ltab'){ lTab=id; store.set(LTAB_KEY,lTab); return renderLedger(); }
+  if(act==='bcat'){ lBrandCat=v; return renderLedger(); }
+  if(act==='gcat'){ lGal=v; return renderLedger(); }
+  if(act==='export') return lExport();
+  if(act==='reset'){ if(confirm('清除這個瀏覽器上的本機修改（價格、退款、新增項目）？JSON 資料不受影響。')){ lsave({}); renderLedger(); } return; }
+  const M=lmodel();
+  if(act==='editp'){ const p=M.prods.find(x=>x.id===id); if(!p) return;
+    ldialog('改價：'+p.name,[{k:'unit',label:'單價（¥，含稅）',type:'number',value:p.unit_jpy,req:true},{k:'qty',label:'數量',type:'number',value:p.quantity,req:true}],r=>{const o=lov(), u=lnum(r.unit), q=lnum(r.qty); if(u==null||q==null) return;
+      if(p.added){ const a=o.add.find(x=>x.id===id); if(a){a.unit_jpy=u;a.quantity=q;} }
+      else { const base=LD.products.find(x=>x.id===id); if(base&&u===base.unit_jpy&&q===base.quantity) delete o.price[id]; else o.price[id]={unit:u,qty:q}; }
+      lsave(o); renderLedger(); },'修改會同步調整該筆交易小計；原始收據小計不變。'); return; }
+  if(act==='delp'){ if(confirm('刪除這個本機新增的商品？')){ ov.add=ov.add.filter(x=>x.id!==id); lsave(ov); renderLedger(); } return; }
+  if(act==='addp'){ const p=M.pur[id]; ldialog('新增商品：'+p.store,[{k:'name',label:'品名',req:true},{k:'unit',label:'單價（¥，含稅）',type:'number',req:true},{k:'qty',label:'數量',type:'number',value:1,req:true}],r=>{const u=lnum(r.unit), q=lnum(r.qty); if(!r.name||u==null||q==null) return; const o=lov(); o.add.push({id:'x'+Date.now().toString(36),purchase_id:id,name:r.name.trim(),unit_jpy:u,quantity:q}); lsave(o); renderLedger(); },'新增後會把差額加進這筆交易小計；圖片顯示待補。'); return; }
+  if(act==='editc'){ const k=b.dataset.k, c=M.cmp.find(x=>(x.added?x.id:x.name)===k); if(!c) return;
+    ldialog('改比價：'+c.name,[{k:'jpy',label:'價格（¥，留空＝待補）',type:'number',value:c.jpy},{k:'qty',label:'數量（留空＝待補）',type:'number',value:c.quantity}],r=>{const o=lov(), j=lnum(r.jpy), q=lnum(r.qty);
+      if(c.added){ const a=o.cmpAdd.find(x=>x.id===k); if(a){a.jpy=j;a.qty=q;} } else o.cmp[c.name]={jpy:j,qty:q};
+      lsave(o); renderLedger(); },'比價不計入支出。'); return; }
+  if(act==='delc'){ if(confirm('刪除這個本機新增的比價項目？')){ ov.cmpAdd=ov.cmpAdd.filter(x=>x.id!==b.dataset.k); lsave(ov); renderLedger(); } return; }
+  if(act==='addc'){ ldialog('新增比價',[{k:'name',label:'品名',req:true},{k:'jpy',label:'價格（¥，留空＝待補）',type:'number'},{k:'qty',label:'數量（留空＝待補）',type:'number'},{k:'note',label:'備註（選填）'}],r=>{ if(!r.name) return; const o=lov(); o.cmpAdd.push({id:'c'+Date.now().toString(36),name:r.name.trim(),jpy:lnum(r.jpy),qty:lnum(r.qty),note:(r.note||'').trim()||null}); lsave(o); renderLedger(); }); return; }
+}
+function lChange(e){
+  const el=e.target, act=el.dataset&&el.dataset.act; if(act!=='rfa'&&act!=='rfr') return;
+  const ov=lov(), tid=el.dataset.tid, o=ov.refund[tid]||(ov.refund[tid]={});
+  if(act==='rfa'){ const n=lnum(el.value); if(n==null){ delete ov.refund[tid]; } else { o.actual=n; } }
+  if(act==='rfr'){ o.received=el.checked; }
+  lsave(ov); renderLedger();
+}
+document.getElementById('ledger').addEventListener('click',lClick);
+document.getElementById('compare').addEventListener('click',lClick);
+document.getElementById('ledger').addEventListener('change',lChange);
+loadLedgerData().then(renderLedger);
 
 /* ===================== NAV HIGHLIGHT ===================== */
 const navLinks=[...document.querySelectorAll('#topnav a')];
