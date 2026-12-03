@@ -16,5 +16,11 @@
     "path": "images/products/shrimp-gold.jpg",
     "source": "IMG_1061(1).jpeg",
     "status": "user_reference"
+  },
+  {
+    "product_id": "p09-03",
+    "path": "images/products/allie-lasting-primer-uv.jpg",
+    "source": "使用者截圖裁切（品名與花王官方 JAN 4973167521397 相符）",
+    "status": "user_screenshot_crop"
   }
 ]
