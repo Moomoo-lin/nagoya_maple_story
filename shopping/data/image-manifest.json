@@ -102,15 +102,21 @@
     "status": "keyword_search_image"
   },
   {
-    "product_id": "p03-10",
-    "path": "images/products/canmake-creamy-touch-liner.jpg",
-    "source": "Google 圖片「キャンメイク クリーミータッチライナー」（@cosme 單支圖）。色號已確認：No.04 = ガーネットバーガンディ（赤茶），JAN 4901008310916（@cosme https://www.cosme.net/variations/1056060/、ツルハ 相符）；但這張圖本身是否為 04 色未核對，故仍標同系列代用圖",
-    "status": "series_substitute_image"
-  },
-  {
     "product_id": "p03-11",
     "path": "images/products/canmake-marshmallow-finish-powder-mini-mi.jpg",
     "source": "Google 圖片「キャンメイク マシュマロフィニッシュパウダー mini MI」；關鍵字比對，未核對條碼",
     "status": "keyword_search_image"
+  },
+  {
+    "product_id": "p03-10",
+    "path": "images/products/canmake-creamy-touch-liner-04-garnet-burgundy.jpg",
+    "source": "使用者提供的預覽截圖裁切（筆身印有 Creamy Touch Liner 04）；No.04 ガーネットバーガンディ，JAN 4901008310916（@cosme／ツルハ 查得）；舊的同系列代用圖已取代",
+    "status": "user_screenshot_crop"
+  },
+  {
+    "product_id": "p06-01",
+    "path": "images/products/uniqlo-brushed-jersey-wide-pants-dark-brown.jpg",
+    "source": "使用者提供的預覽截圖裁切（使用者已確認為購買款）；UNIQLO 商品頁網址 E479284-000 未驗證",
+    "status": "user_screenshot_crop"
   }
 ]
