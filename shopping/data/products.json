@@ -34,8 +34,8 @@
     "code": null,
     "total_jpy": 500,
     "estimated_twd": 104.0,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/chiikawa-fried-shrimp-keychain.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -47,8 +47,8 @@
     "code": null,
     "total_jpy": 495,
     "estimated_twd": 102.96,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/usahachi-prince-keychain.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -73,8 +73,8 @@
     "code": null,
     "total_jpy": 220,
     "estimated_twd": 45.76,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/keana-nadeshiko-soda-bath.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -99,8 +99,8 @@
     "code": null,
     "total_jpy": 638,
     "estimated_twd": 132.7,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/rosy-rosa-black-puff-2p.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -138,8 +138,8 @@
     "code": null,
     "total_jpy": 264,
     "estimated_twd": 54.91,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/bubble-lavender-bath.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -151,8 +151,8 @@
     "code": null,
     "total_jpy": 1540,
     "estimated_twd": 320.32,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/kate-eyeshadow-or-1.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -164,8 +164,8 @@
     "code": null,
     "total_jpy": 990,
     "estimated_twd": 205.92,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/laka-mini-120.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -216,8 +216,8 @@
     "code": null,
     "total_jpy": 23100,
     "estimated_twd": 4804.8,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/montbell-neige-down-light-gray.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -242,8 +242,8 @@
     "code": "2000228297211",
     "total_jpy": 2990,
     "estimated_twd": 621.92,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/uniqlo-cotton-wide-pants-light-gray.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -255,8 +255,8 @@
     "code": "2000233542528",
     "total_jpy": 990,
     "estimated_twd": 205.92,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/uniqlo-heattech-crew-light-gray.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -268,8 +268,8 @@
     "code": "2000229039407",
     "total_jpy": 2990,
     "estimated_twd": 621.92,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/uniqlo-cashmere-ribbed-turtleneck-black.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -294,8 +294,8 @@
     "code": null,
     "total_jpy": 3430,
     "estimated_twd": 713.44,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/comme-ca-dark-gray-fuzzy-knit.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -411,8 +411,8 @@
     "code": "4589409136139",
     "total_jpy": 3520,
     "estimated_twd": 732.16,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/andbe-cushion-light-beige.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -424,8 +424,8 @@
     "code": null,
     "total_jpy": 11880,
     "estimated_twd": 2471.04,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/new-balance-u2002rm.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -437,8 +437,8 @@
     "code": "2000227586118",
     "total_jpy": 1290,
     "estimated_twd": 268.32,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/uniqlo-airism-boxer-brief-black.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -450,8 +450,8 @@
     "code": "2000229039629",
     "total_jpy": 2990,
     "estimated_twd": 621.92,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/uniqlo-cashmere-ribbed-turtleneck-brown.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -463,8 +463,8 @@
     "code": "2000226210069",
     "total_jpy": 2990,
     "estimated_twd": 621.92,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/uniqlo-merino-ribbed-turtleneck-brown.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -476,8 +476,8 @@
     "code": "2000232387038",
     "total_jpy": 2990,
     "estimated_twd": 621.92,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/uniqlo-merino-ribbed-turtleneck-beige.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -489,8 +489,8 @@
     "code": "2000220741187",
     "total_jpy": 3990,
     "estimated_twd": 829.92,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/uniqlo-c-sweatshirt-brown.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -502,8 +502,8 @@
     "code": "2000227586118",
     "total_jpy": 1290,
     "estimated_twd": 268.32,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/uniqlo-airism-boxer-brief-black-2.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -515,8 +515,8 @@
     "code": "2000227586323",
     "total_jpy": 1290,
     "estimated_twd": 268.32,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/uniqlo-airism-boxer-brief-black-3.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
@@ -541,8 +541,8 @@
     "code": null,
     "total_jpy": 490,
     "estimated_twd": 101.92,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/muji-magnet-cable-holder-black.jpg",
+    "image_status": "catalog_preview_unverified",
     "purchase_status": "purchased"
   },
   {
