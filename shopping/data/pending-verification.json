@@ -111,5 +111,9 @@
   {
     "issue": "p09-04 hi-res catalog image: EX03 version not verified against official image (old official capture replaced at user request)",
     "product_id": "p09-04"
+  },
+  {
+    "issue": "p03-03 name says mini finger puff / ¥880, but user-confirmed image is ROSY ROSA マルチファンデパフ 2P SLIM (54mm); name and price to be reconciled",
+    "product_id": "p03-03"
   }
 ]

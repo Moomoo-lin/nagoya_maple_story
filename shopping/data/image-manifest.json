@@ -250,5 +250,11 @@
     "path": "images/products/muji-magnet-cable-holder-black.jpg",
     "source": "使用者提供的商品圖鑑 HTML（24fedc51）內嵌圖；錄影預覽裁切，款式／色號待核對，非官方原圖",
     "status": "catalog_preview_unverified"
+  },
+  {
+    "product_id": "p03-03",
+    "path": "images/products/rosy-rosa-multi-foundation-puff-2p-slim-black.jpg",
+    "source": "使用者提供的 Cosmed 賣場截圖裁切（Rosy Rosa 全效底妝黑粉撲2入-水滴薄款＝マルチファンデパフ 2P スリム，54mm／厚7mm）；使用者指認為一包兩個黑色；品名「迷你手指粉撲」與 ¥880 是否相符待核",
+    "status": "user_screenshot_crop"
   }
 ]
