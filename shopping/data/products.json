@@ -86,8 +86,8 @@
     "code": null,
     "total_jpy": 880,
     "estimated_twd": 183.04,
-    "image": "images/products/rosy-rosa-multi-foundation-puff-2p-slim-black.jpg",
-    "image_status": "user_screenshot_crop",
+    "image": null,
+    "image_status": "pending",
     "purchase_status": "purchased"
   },
   {
@@ -99,8 +99,8 @@
     "code": null,
     "total_jpy": 638,
     "estimated_twd": 132.7,
-    "image": "images/products/rosy-rosa-black-puff-2p.jpg",
-    "image_status": "catalog_preview_unverified",
+    "image": "images/products/rosy-rosa-multi-foundation-puff-2p-slim-black.jpg",
+    "image_status": "user_screenshot_crop",
     "purchase_status": "purchased"
   },
   {

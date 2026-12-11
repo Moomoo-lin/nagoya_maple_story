@@ -8,10 +8,6 @@
     "purchase_id": "t08"
   },
   {
-    "issue": "image not acquired",
-    "product_id": "p03-03"
-  },
-  {
     "issue": "UMBRO date, actual payment, tax method and customs status unknown"
   },
   {
@@ -31,10 +27,6 @@
   {
     "issue": "catalog preview image unverified (style/colour not checked against barcode)",
     "product_id": "p03-02"
-  },
-  {
-    "issue": "catalog preview image unverified (style/colour not checked against barcode)",
-    "product_id": "p03-04"
   },
   {
     "issue": "catalog preview image unverified (style/colour not checked against barcode)",
@@ -113,7 +105,11 @@
     "product_id": "p09-04"
   },
   {
-    "issue": "p03-03 name says mini finger puff / ¥880, but user-confirmed image is ROSY ROSA マルチファンデパフ 2P SLIM (54mm); name and price to be reconciled",
+    "issue": "image not acquired",
+    "product_id": "p03-03"
+  },
+  {
+    "issue": "p03-03 mini finger puff ¥880: ROSY ROSA model not identified (not the 2P slim used for p03-04)",
     "product_id": "p03-03"
   }
 ]

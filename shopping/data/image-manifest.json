@@ -138,12 +138,6 @@
     "status": "catalog_preview_unverified"
   },
   {
-    "product_id": "p03-04",
-    "path": "images/products/rosy-rosa-black-puff-2p.jpg",
-    "source": "使用者提供的商品圖鑑 HTML（24fedc51）內嵌圖；錄影預覽裁切，款式／色號待核對，非官方原圖",
-    "status": "catalog_preview_unverified"
-  },
-  {
     "product_id": "p03-07",
     "path": "images/products/bubble-lavender-bath.jpg",
     "source": "使用者提供的商品圖鑑 HTML（24fedc51）內嵌圖；錄影預覽裁切，款式／色號待核對，非官方原圖",
@@ -252,9 +246,9 @@
     "status": "catalog_preview_unverified"
   },
   {
-    "product_id": "p03-03",
+    "product_id": "p03-04",
     "path": "images/products/rosy-rosa-multi-foundation-puff-2p-slim-black.jpg",
-    "source": "使用者提供的 Cosmed 賣場截圖裁切（Rosy Rosa 全效底妝黑粉撲2入-水滴薄款＝マルチファンデパフ 2P スリム，54mm／厚7mm）；使用者指認為一包兩個黑色；品名「迷你手指粉撲」與 ¥880 是否相符待核",
+    "source": "使用者提供的 Cosmed 賣場截圖裁切（Rosy Rosa 全效底妝黑粉撲2入-水滴薄款＝マルチファンデパフ 2P スリム，¥638 相符）；使用者確認為一包兩個黑色",
     "status": "user_screenshot_crop"
   }
 ]
