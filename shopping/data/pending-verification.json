@@ -111,5 +111,9 @@
   {
     "issue": "catalog preview image unverified (style/colour not checked against barcode)",
     "product_id": "p12-02"
+  },
+  {
+    "issue": "p09-04 hi-res catalog image: EX03 version not verified against official image (old official capture replaced at user request)",
+    "product_id": "p09-04"
   }
 ]
