@@ -22,5 +22,95 @@
     "path": "images/products/allie-lasting-primer-uv.jpg",
     "source": "使用者截圖裁切（品名與花王官方 JAN 4973167521397 相符）",
     "status": "user_screenshot_crop"
+  },
+  {
+    "product_id": "p09-04",
+    "path": "images/products/heavy-rotation-eyebrow-ex-03.jpg",
+    "source": "@cosme https://www.cosme.net/variations/1182573/（JAN 4901433141024 相符）；頁面截取",
+    "status": "official_image_capture"
+  },
+  {
+    "product_id": "p09-05",
+    "path": "images/products/love-liner-r5-milk-brown.jpg",
+    "source": "@cosme https://www.cosme.net/variations/1219112/（JAN 4570159423754 相符）；頁面截取",
+    "status": "official_image_capture"
+  },
+  {
+    "product_id": "p09-06",
+    "path": "images/products/laka-fruity-glam-tint-103-humming.jpg",
+    "source": "@cosme https://www.cosme.com/products/detail.php?product_id=301235（JAN 8809611861688 相符，#103 ハミング；使用者確認）",
+    "status": "official_image_capture"
+  },
+  {
+    "product_id": "p09-07",
+    "path": "images/products/mapepe-compact-pocket-comb-latte-beige.jpg",
+    "source": "@cosme https://www.cosme.net/variations/1175476/（JAN 4901604574408 相符）；頁面截取",
+    "status": "official_image_capture"
+  },
+  {
+    "product_id": "p09-08",
+    "path": "images/products/allie-color-tuning-uv-01.jpg",
+    "source": "花王 https://www.kao-kirei.com/ja/item/kbb/allie/4973167034088/（JAN 4973167034088 相符）；頁面截取",
+    "status": "official_image_capture"
+  },
+  {
+    "product_id": "p12-01",
+    "path": "images/products/muji-heat-shield-folding-parasol-50-black.jpg",
+    "source": "Askul https://www.askul.co.jp/p/WNE2550/（型番76960300，JAN 4548076960300 相符）；零售商商品圖，非 MUJI 官網圖",
+    "status": "retailer_image_capture"
+  },
+  {
+    "product_id": "p09-01",
+    "path": "images/products/goosuupea-powder-bath-lavender-bergamot.jpg",
+    "source": "Google 圖片（Charley 商品圖）；JAN 4975541095579 = ラベンダー＆ベルガモット；使用者同意先用同系列圖",
+    "status": "series_substitute_image"
+  },
+  {
+    "product_id": "p09-02",
+    "path": "images/products/hokuriku-kasei-asu-e-no-bihada-jikan-sumihada-night.jpg",
+    "source": "Google 圖片（@cosme 商品圖）澄み肌ナイト；香味未確認，使用者同意先用任一款",
+    "status": "series_substitute_image"
+  },
+  {
+    "product_id": "p02-01",
+    "path": "images/products/calbee-jagabee-tebasaki.jpg",
+    "source": "Google 圖片「Jagabee 手羽先味」；關鍵字比對，未核對條碼",
+    "status": "keyword_search_image"
+  },
+  {
+    "product_id": "p02-02",
+    "path": "images/products/kameda-happy-turn-tebasaki-tokai.jpg",
+    "source": "Google 圖片「ハッピーターン 東海限定 あまから手羽先味」；關鍵字比對，未核對條碼",
+    "status": "keyword_search_image"
+  },
+  {
+    "product_id": "p03-01",
+    "path": "images/products/koikeya-karamucho-stick-hot-chili.jpg",
+    "source": "Google 圖片「湖池屋 スティックカラムーチョ ホットチリ味」；關鍵字比對，包裝規格未確認",
+    "status": "keyword_search_image"
+  },
+  {
+    "product_id": "p03-05",
+    "path": "images/products/uha-gummy-supplement-iron-folic-acid.jpg",
+    "source": "Google 圖片「UHAグミサプリ 鉄＆葉酸 20日分」；關鍵字比對，未核對條碼",
+    "status": "keyword_search_image"
+  },
+  {
+    "product_id": "p03-06",
+    "path": "images/products/fino-premium-touch-hair-milk-140ml.jpg",
+    "source": "Google 圖片「フィーノ プレミアムタッチ 浸透美容液ヘアミルク 140ml」；關鍵字比對，未核對條碼",
+    "status": "keyword_search_image"
+  },
+  {
+    "product_id": "p03-10",
+    "path": "images/products/canmake-creamy-touch-liner.jpg",
+    "source": "Google 圖片「キャンメイク クリーミータッチライナー」；色號 04 未確認，同系列代用",
+    "status": "series_substitute_image"
+  },
+  {
+    "product_id": "p03-11",
+    "path": "images/products/canmake-marshmallow-finish-powder-mini-mi.jpg",
+    "source": "Google 圖片「キャンメイク マシュマロフィニッシュパウダー mini MI」；關鍵字比對，未核對條碼",
+    "status": "keyword_search_image"
   }
 ]

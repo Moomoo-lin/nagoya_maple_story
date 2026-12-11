@@ -9,23 +9,11 @@
   },
   {
     "issue": "image not acquired",
-    "product_id": "p02-01"
-  },
-  {
-    "issue": "image not acquired",
-    "product_id": "p02-02"
-  },
-  {
-    "issue": "image not acquired",
     "product_id": "p02-03"
   },
   {
     "issue": "image not acquired",
     "product_id": "p02-04"
-  },
-  {
-    "issue": "image not acquired",
-    "product_id": "p03-01"
   },
   {
     "issue": "image not acquired",
@@ -41,14 +29,6 @@
   },
   {
     "issue": "image not acquired",
-    "product_id": "p03-05"
-  },
-  {
-    "issue": "image not acquired",
-    "product_id": "p03-06"
-  },
-  {
-    "issue": "image not acquired",
     "product_id": "p03-07"
   },
   {
@@ -58,14 +38,6 @@
   {
     "issue": "image not acquired",
     "product_id": "p03-09"
-  },
-  {
-    "issue": "image not acquired",
-    "product_id": "p03-10"
-  },
-  {
-    "issue": "image not acquired",
-    "product_id": "p03-11"
   },
   {
     "issue": "image not acquired",
@@ -94,34 +66,6 @@
   {
     "issue": "image not acquired",
     "product_id": "p07-01"
-  },
-  {
-    "issue": "image not acquired",
-    "product_id": "p09-01"
-  },
-  {
-    "issue": "image not acquired",
-    "product_id": "p09-02"
-  },
-  {
-    "issue": "image not acquired",
-    "product_id": "p09-04"
-  },
-  {
-    "issue": "image not acquired",
-    "product_id": "p09-05"
-  },
-  {
-    "issue": "image not acquired",
-    "product_id": "p09-06"
-  },
-  {
-    "issue": "image not acquired",
-    "product_id": "p09-07"
-  },
-  {
-    "issue": "image not acquired",
-    "product_id": "p09-08"
   },
   {
     "issue": "image not acquired",
@@ -158,10 +102,6 @@
   {
     "issue": "image not acquired",
     "product_id": "p11-07"
-  },
-  {
-    "issue": "image not acquired",
-    "product_id": "p12-01"
   },
   {
     "issue": "image not acquired",

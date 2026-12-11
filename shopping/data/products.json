@@ -8,8 +8,8 @@
     "code": null,
     "total_jpy": 1200,
     "estimated_twd": 249.6,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/calbee-jagabee-tebasaki.jpg",
+    "image_status": "keyword_search_image",
     "purchase_status": "purchased"
   },
   {
@@ -21,8 +21,8 @@
     "code": null,
     "total_jpy": 220,
     "estimated_twd": 45.76,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/kameda-happy-turn-tebasaki-tokai.jpg",
+    "image_status": "keyword_search_image",
     "purchase_status": "purchased"
   },
   {
@@ -60,8 +60,8 @@
     "code": null,
     "total_jpy": 105,
     "estimated_twd": 21.84,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/koikeya-karamucho-stick-hot-chili.jpg",
+    "image_status": "keyword_search_image",
     "purchase_status": "purchased"
   },
   {
@@ -112,8 +112,8 @@
     "code": null,
     "total_jpy": 669,
     "estimated_twd": 139.15,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/uha-gummy-supplement-iron-folic-acid.jpg",
+    "image_status": "keyword_search_image",
     "purchase_status": "purchased"
   },
   {
@@ -125,8 +125,8 @@
     "code": null,
     "total_jpy": 1320,
     "estimated_twd": 274.56,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/fino-premium-touch-hair-milk-140ml.jpg",
+    "image_status": "keyword_search_image",
     "purchase_status": "purchased"
   },
   {
@@ -177,8 +177,8 @@
     "code": null,
     "total_jpy": 792,
     "estimated_twd": 164.74,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/canmake-creamy-touch-liner.jpg",
+    "image_status": "series_substitute_image",
     "purchase_status": "purchased"
   },
   {
@@ -190,8 +190,8 @@
     "code": null,
     "total_jpy": 880,
     "estimated_twd": 183.04,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/canmake-marshmallow-finish-powder-mini-mi.jpg",
+    "image_status": "keyword_search_image",
     "purchase_status": "purchased"
   },
   {
@@ -307,8 +307,8 @@
     "code": "4975541095579",
     "total_jpy": 220,
     "estimated_twd": 45.76,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/goosuupea-powder-bath-lavender-bergamot.jpg",
+    "image_status": "series_substitute_image",
     "purchase_status": "purchased"
   },
   {
@@ -320,8 +320,8 @@
     "code": "4938165311579",
     "total_jpy": 220,
     "estimated_twd": 45.76,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/hokuriku-kasei-asu-e-no-bihada-jikan-sumihada-night.jpg",
+    "image_status": "series_substitute_image",
     "purchase_status": "purchased"
   },
   {
@@ -346,8 +346,8 @@
     "code": "4901433141024",
     "total_jpy": 924,
     "estimated_twd": 192.19,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/heavy-rotation-eyebrow-ex-03.jpg",
+    "image_status": "official_image_capture",
     "purchase_status": "purchased"
   },
   {
@@ -359,8 +359,8 @@
     "code": "4570159423754",
     "total_jpy": 1760,
     "estimated_twd": 366.08,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/love-liner-r5-milk-brown.jpg",
+    "image_status": "official_image_capture",
     "purchase_status": "purchased"
   },
   {
@@ -372,8 +372,8 @@
     "code": "8809611861688",
     "total_jpy": 1980,
     "estimated_twd": 411.84,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/laka-fruity-glam-tint-103-humming.jpg",
+    "image_status": "official_image_capture",
     "purchase_status": "purchased"
   },
   {
@@ -385,8 +385,8 @@
     "code": "4901604574408",
     "total_jpy": 550,
     "estimated_twd": 114.4,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/mapepe-compact-pocket-comb-latte-beige.jpg",
+    "image_status": "official_image_capture",
     "purchase_status": "purchased"
   },
   {
@@ -398,8 +398,8 @@
     "code": "4973167034088",
     "total_jpy": 2167,
     "estimated_twd": 450.74,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/allie-color-tuning-uv-01.jpg",
+    "image_status": "official_image_capture",
     "purchase_status": "purchased"
   },
   {
@@ -528,8 +528,8 @@
     "code": null,
     "total_jpy": 1990,
     "estimated_twd": 413.92,
-    "image": null,
-    "image_status": "pending",
+    "image": "images/products/muji-heat-shield-folding-parasol-50-black.jpg",
+    "image_status": "retailer_image_capture",
     "purchase_status": "purchased"
   },
   {
